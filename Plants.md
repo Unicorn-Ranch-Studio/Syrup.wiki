@@ -11,4 +11,10 @@ Plants and the way that the player will progress. Plants can be planted in certa
 | Poision Ivy* | 1* hp  | 1* m              | 2* energy    | 1* day      | Dirt      | Itchy: Reduces spread rate if trash that damages this            | 
 | Juniper*     | 3* hp  | 3* m              | 2* energy    | 2* day      | Gravel    | WIP*                                                             | 
 | Pine*        | 4* hp  | 4* m              | 4* energy    | 4* day      | Gravel    | Smells Nice:Reduces the damage radius of trash that damages this |
-| MORE COMING* | ?* hp  | ?* m              | ?* energy    | ?* day      | ?*        | ?*                                                               |
+| MORE COMING* | ?* hp  | ?* m              | ?* energy    | ?* day      | ?*        | ?*                                                               
+| cat tails | ?* hp  | ?* m              | ?* energy    | ?* day      | marsh       | ?*  
+| bundle of mushrooms | ?* hp  | ?* m              | ?* energy    | ?* day      | marsh        | ?*  
+| cactus | ?* hp  | ?* m              | ?* energy    | ?* day      | sand       | ?*  
+| sugar cane | ?* hp  | ?* m              | ?* energy    | ?* day      | sand       | ?*  
+| succulents | ?* hp  | ?* m              | ?* energy    | ?* day      | sand        | ?*  
+| sedges | ?* hp  | ?* m              | ?* energy    | ?* day      | marsh        | ?*  
