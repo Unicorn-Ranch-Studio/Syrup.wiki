@@ -18,3 +18,4 @@ Plants and the way that the player will progress. Plants can be planted in certa
 | sugar cane | ?* hp  | ?* m              | ?* energy    | ?* day      | sand       | ?*  
 | succulents | ?* hp  | ?* m              | ?* energy    | ?* day      | sand        | ?*  
 | sedges | ?* hp  | ?* m              | ?* energy    | ?* day      | marsh        | ?*  
+| lily pads with stems (growing on ground) | ?* hp  | ?* m              | ?* energy    | ?* day      | marsh        | ?*  
