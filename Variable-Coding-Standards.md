@@ -37,7 +37,7 @@ For variables declared as an iterator for a for each loop, variable names should
 
 ### Bad Examples:
 
-* `int Players;` - `int` is a sinugalr type, and it is unclear what an integer player is.
+* `int Players;` - `int` is a singular type, and it is unclear what an integer player is.
 * `float Force;` - It is too ambiguous.
 * `bool IsDead` - Does not have the `b` prefix. "Is" is a verb.
 * `TArray<AActor*> AimTarget;` - TArray names should be plural.
