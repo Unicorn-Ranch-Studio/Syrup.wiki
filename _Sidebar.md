@@ -1,4 +1,4 @@
-# [Home](https://github.com/LiamDHealey/Voidsinger/wiki)
+# [Home](https://github.com/LiamDHealey/Syrup/wiki)
 * ## [Plants](https://github.com/LiamDHealey/Syrup/wiki/Plants/)
 * ## [Trash](https://github.com/LiamDHealey/Syrup/wiki/Trash/)
 * ## [NPCs](https://github.com/LiamDHealey/Syrup/wiki/NPCs)
