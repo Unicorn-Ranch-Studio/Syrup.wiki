@@ -1,4 +1,4 @@
-Trash is the primary enemy of the player and the source of conflict and challenges in the game. Trash will be filling the map at the start of the game and will replicate itself over time. Trash will damage plants near them and some will have a special effect that hinders the player or further damage the forest. The player can clean up trash at the cost of energy.
+Trash is the primary enemy of the player and the source of conflict and challenges in the game. Trash will be filling the map at the start of the game and will replicate itself over time. Trash will damage [plants](https://github.com/LiamDHealey/Syrup/wiki/Plants/) near them and some will have a special effect that hinders the player or further damage the forest. The player can clean up trash at the cost of energy.
 
 | Name              | Damage | Damage Radius | Cleanup Cost | Spread Time | Effect                                                           |
 |-------------------|--------|---------------|--------------|-------------|------------------------------------------------------------------|
