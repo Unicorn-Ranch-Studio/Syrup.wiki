@@ -10,13 +10,18 @@ NPCs are the player's primary ally and form of progression throughout the game. 
 
 ## Minigames
 
+### Bird Watching
+
+* **Cost:** 1 energy
+* **Reward:** Bird photo (1-3 star quality depending on proximity to bird)
+
+Birds will spawn around the map and the goal is to take photos of them from as close as possible without scaring the bird. In order to avoid scaring the bird, the player must walk slowly and avoid stepping on sticks. The bird may also fly away without being spooked and the camera will always scare away the bird.
+
 ### Trash Fishing
 
 * **Cost:** 1 energy
-* **Reward:** Aquatic Trash (1-3 star quality depending on difficulty)
+* **Reward:** Aquatic Trash (1-3 star quality the size of the trash)
 
-This minigame will involve trying to navigate a hook through the water without touching any nature before reaching the trash and then bringing that trash to the surface. The hook would be hard to control and there may be currents that will push the hook.*
+Trash of varying sizes will spawn in bodies of water. The player's goal will be to cast their rod such that it lands on the trash and then reel it in without the trash getting caught on rocks. The player casts a line by holding a button and the duration of the hold determines how far the line will go. They will then hold that button to pull the trash towards themselves. The player may walk while fishing. If the trash hits a rock then the line is disconnected. Each cast cost 1 energy.
 
-*Idea still a work in progress.
-<img width="1158" alt="Fishing" src="https://user-images.githubusercontent.com/56327428/174157807-adbed466-5a14-4131-abf4-d4027d654d59.png">
 
