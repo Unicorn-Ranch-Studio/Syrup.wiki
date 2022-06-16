@@ -1,4 +1,4 @@
-Plants and the way that the player will progress. Plants can be planted in certain soil types at the cost of energy once the player has unlocked the necessary seeds from an NPC after which the plant will take time to grow. Plants have a protection radius that prevents trash from spreading near them and some have special effects that help the player defend against the trash. Plants will take damage from nearby trash and will die if the trash is not cleaned if all plants are killed the game is lost.
+Plants and the way that the player will progress. Plants can be planted in certain soil types at the cost of energy once the player has unlocked the necessary seeds from an NPC after which the plant will take time to grow. Plants have a protection radius that prevents trash from spreading near them and some have special effects that help the player defend against the trash. Plants will take damage from nearby trash and will die if the trash is not cleaned, and if all plants are killed then the game is lost.
 
 *Not final stat
 
