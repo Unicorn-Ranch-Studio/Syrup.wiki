@@ -1,3 +1,10 @@
+# [Home](https://github.com/LiamDHealey/Voidsinger/wiki)
+* ## [Plants](https://github.com/LiamDHealey/Syrup/wiki/Plants/)
+* ## [Trash](https://github.com/LiamDHealey/Syrup/wiki/Trash/)
+* ## [NPCs](https://github.com/LiamDHealey/Syrup/wiki/NPCs)
+
+***
+
 # [Devloper's Guide](https://github.com/LiamDHealey/Voidsinger/wiki/Developer's-Guide)
 * ## Coder's Guide
   * ### [Types](https://github.com/LiamDHealey/Syrup/wiki/Type-Coding-Standards)
