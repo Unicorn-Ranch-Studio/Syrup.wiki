@@ -2,10 +2,12 @@ NPCs are the player's primary ally and form of progression throughout the game. 
 
 *Not final stat
 
-| Name         | Associated Plant | Quest                                                                        | Note                                   |
-|--------------|------------------|------------------------------------------------------------------------------|----------------------------------------|
-| Riley        | Shrub            | The Tutorial*                                                                | Is a raccoon. Will take the trash the player has collected and recycle it to end the day.                                                                                                       |
-| Shrimp       | ?*               | ?*                                                                           | Is an armadillo.                       |
-| Fisherman    | ?*               | Collect 3 pieces of aquatic garbage*                                         | Is a fish. Found near a body of water. |
+| Name         | Associated Plant | Quest                                                                        | Note                                 |
+|--------------|------------------|------------------------------------------------------------------------------|--------------------------------------|
+| Riley        | Shrub            | The Tutorial*                                                                | Is a raccoon. Will take the trash the player has collected and recycle it to end the day.                                                                                                     |
+| Shrimp       | ?*               | ?*                                                                           | Is an armadillo.                     |
+| Fisherman    | ?*               | Collect 3 pieces of aquatic garbage*                                         | Is a fish. Found near a body of  water.                                                                                                                                                  |
 
 ## Minigames
+
+### Trash Fishing
