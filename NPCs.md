@@ -11,3 +11,6 @@ NPCs are the player's primary ally and form of progression throughout the game. 
 ## Minigames
 
 ### Trash Fishing
+This minigame will involve trying to navigate a hook through the water without touching any nature before reaching the trash. The hook would be hard to control and there may be currents that will push the hook.
+<img width="1158" alt="Fishing" src="https://user-images.githubusercontent.com/56327428/174157807-adbed466-5a14-4131-abf4-d4027d654d59.png">
+
