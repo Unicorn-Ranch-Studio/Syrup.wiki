@@ -6,15 +6,15 @@ Plants and the way that the player will progress. Plants can be planted in certa
 |--------------|--------|-------------------|--------------|-------------|----------------|-----------------------------------------------------------|
 | Shrub*       | 2* hp  | 2* m              | 2* energy    | 1* day      | Riley          |                                                           |
 | Grass*       | 1* hp  | 1* m              | 1* energy    | 1* day      | ?*             | Trailmaker: Increases player walk speed over this         |
-| Oak*         | 5* hp  | 5* m              | 4* energy    | 3* day      | ?*             |                                                           |
-| Birch*       | 3* hp  | 4* m              | 4* energy    | 2* day      | ?*             | Papery Bark: Interacting with this tree updates the   player's map*                                                                                                                                         |
+| Oak*         | 5* hp  | 5* m              | 4* energy    | 3* days     | ?*             |                                                           |
+| Birch*       | 3* hp  | 4* m              | 4* energy    | 2* days     | ?*             | Papery Bark: Interacting with this tree updates the   player's map*                                                                                                                                         |
 | Poision Ivy* | 1* hp  | 1* m              | 2* energy    | 1* day      | ?*             | Itchy: Reduces spread rate if trash that damages this     | 
-| Juniper*     | 3* hp  | 3* m              | 2* energy    | 2* day      | ?*             | ?*                                                        |
-| Pine*        | 4* hp  | 4* m              | 4* energy    | 4* day      | ?*             | Smells Nice: Reduces the damage radius of trash that   damages this                                                                                                                                          |
-| Cat Tails    | ?* hp  | ?* m              | ?* energy    | ?* day      | ?*             | ?*                                                        |
-| Mushrooms    | ?* hp  | ?* m              | ?* energy    | ?* day      | ?*             | ?*                                                        |
-| Sedges       | ?* hp  | ?* m              | ?* energy    | ?* day      | ?*             | ?*                                                        |
-| Lily Pads    | ?* hp  | ?* m              | ?* energy    | ?* day      | ?*             | ?*                                                        |
-| Cactus       | ?* hp  | ?* m              | ?* energy    | ?* day      | ?*             | ?*                                                        |
-| Sugar Cane   | ?* hp  | ?* m              | ?* energy    | ?* day      | ?*             | ?*                                                        |
-| Succulents   | ?* hp  | ?* m              | ?* energy    | ?* day      | ?*             | ?*                                                        |
+| Juniper*     | 3* hp  | 3* m              | 2* energy    | 2* days     | ?*             | ?*                                                        |
+| Pine*        | 4* hp  | 4* m              | 4* energy    | 4* days     | ?*             | Smells Nice: Reduces the damage radius of trash that   damages this                                                                                                                                          |
+| Cat Tails    | ?* hp  | ?* m              | ?* energy    | ?* days     | ?*             | ?*                                                        |
+| Mushrooms    | ?* hp  | ?* m              | ?* energy    | ?* days     | ?*             | ?*                                                        |
+| Sedges       | ?* hp  | ?* m              | ?* energy    | ?* days     | ?*             | ?*                                                        |
+| Lily Pads    | ?* hp  | ?* m              | ?* energy    | ?* days     | ?*             | ?*                                                        |
+| Cactus       | ?* hp  | ?* m              | ?* energy    | ?* days     | ?*             | ?*                                                        |
+| Sugar Cane   | ?* hp  | ?* m              | ?* energy    | ?* days     | ?*             | ?*                                                        |
+| Succulents   | ?* hp  | ?* m              | ?* energy    | ?* days     | ?*             | ?*                                                        |
