@@ -4,7 +4,7 @@ NPCs are the player's primary ally and form of progression throughout the game. 
 
 | Name         | Associated Plant | Quest                                                                        | Note                                 |
 |--------------|------------------|------------------------------------------------------------------------------|--------------------------------------|
-| Riley        | Shrub            | The Tutorial*                                                                | Is a raccoon. Will take the trash the player has collected and recycle it to end the day. Will start free of trash                                                                            |
+| Riley        | Shrub            | The Tutorial*                                                                | Is a raccoon. Will take the trash the player has collected and recycle it to end the day. Will start free of trash.                                                                           |
 | Shrimp       | ?*               | ?*                                                                           | Is an armadillo.                     |
 | Fisherman    | ?*               | Collect 3 pieces of 1 star or better aquatic garbage*                        | Is a fish. Found near a body of  water.                                                                                                                                                  |
 
@@ -13,7 +13,7 @@ NPCs are the player's primary ally and form of progression throughout the game. 
 ### Bird Watching
 
 * **Cost:** 1 energy
-* **Reward:** Bird photo (1-3 star quality depending on proximity to bird)
+* **Reward:** Bird Photo (1-3 star quality depending on proximity to bird)
 
 Birds will spawn around the map and the goal is to take photos of them from as close as possible without scaring the bird. In order to avoid scaring the bird, the player must walk slowly and avoid stepping on sticks. The bird may also fly away without being spooked and the camera will always scare away the bird.
 
@@ -24,4 +24,9 @@ Birds will spawn around the map and the goal is to take photos of them from as c
 
 Trash of varying sizes will spawn in bodies of water. The player's goal will be to cast their rod such that it lands on the trash and then reel it in without the trash getting caught on rocks. The player casts a line by holding a button and the duration of the hold determines how far the line will go. They will then hold that button to pull the trash towards themselves. The player may walk while fishing. If the trash hits a rock then the line is disconnected. Each cast cost 1 energy.
 
+### Rock Collecting
 
+* **Cost:** 1 energy
+* **Reward:** Shiny Rock (1-3 star quality the hardness of the rock)
+
+Small rocks will spawn around the map. The player can pick up these rocks and then throw them at hard things to break them open to find crystals. Throwing distance is determined by how long the player holds the button, but if held too long the power will decrease. The higher the power the fewer number of throws it will take to break the rock. Hitting hard objects with the rock also helps break it quicker.
