@@ -47,17 +47,17 @@ Examples:
 * `BB_Hawk`
 * `BP_Task_LookAtPlayer`
 
-| **Art Assets** | ----- | **Code Assets** | ----- | **Design Assets** | ----- | **Sound Assets** | ----- |
-|--------|--------|--------|--------|--------|--------|--------|--------|
-| ***File Type*** | ***Prefix*** | ***File Type*** | ***Prefix*** | ***File Type*** | ***Prefix*** | ***File Type*** | ***Prefix*** |
-| Texture | T | Blueprint | BP | Data Asset | DA | Wave | W |
-| Material | M | Widget Blueprint | WBP | Part Data Asset | PDA | Metasound | MS |
-| Material Instance | MI | Blueprint Function Library | BFL | Ship Data Asset | SDA | Sound Class | SC |
-| Niagara Emitter | FXE | Blueprint Macro Library | BML | Data Table | DT | Sound Class Mix | SMX |
-| Niagara System | FXS | Blueprint Interface | BI | Curve Table | CT | Sound Attenuation | SA |
-| Niagara Function | FXF | Enum | E | ----- | ----- | ----- | ----- |
-| Static Mesh | SM | Structure | F | ----- | ----- | ----- | ----- |
-| Skeletal Mesh | SKM | ----- | ----- | ----- | ----- | ----- | ----- |
+| **Art Assets**    | ------------ | **Code Assets**            | ------------ | **Design Assets** | ------------ | **Sound Assets**  | ------------ |
+|-------------------|--------------|----------------------------|--------------|-------------------|--------------|-------------------|--------------|
+| ***File Type***   | ***Prefix*** | ***File Type***            | ***Prefix*** | ***File Type***   | ***Prefix*** | ***File Type***   | ***Prefix*** |
+| Texture           | T            | Blueprint                  | BP           | Data Asset        | DA           | Wave              | W            |
+| Material          | M            | Widget Blueprint           | WBP          | Part Data Asset   | PDA          | Metasound         | MS           |
+| Material Instance | MI           | Blueprint Function Library | BFL          | Ship Data Asset   | SDA          | Sound Class       | SC           |
+| Niagara Emitter   | FXE          | Blueprint Macro Library    | BML          | Data Table        | DT           | Sound Class Mix   | SMX          |
+| Niagara System    | FXS          | Blueprint Interface        | BI           | Curve Table       | CT           | Sound Attenuation | SA           |
+| Niagara Function  | FXF          | Enum                       | E            |                   |              |                   |              |
+| Static Mesh       | SM           | Structure                  | F            |                   |              |                   |              |
+| Skeletal Mesh     | SKM          |                            |              |                   |              |                   |              |
 
 ## Hierarchy
 
