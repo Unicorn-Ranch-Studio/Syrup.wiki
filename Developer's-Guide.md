@@ -47,7 +47,7 @@ Examples:
 * `BB_Hawk`
 * `BP_Task_LookAtPlayer`
 
-| **Art Assets**    | -------      | **Code Assets**            | -------      | **Design Assets** | -------      | **Sound Assets**  | -------      |
+| **Art Assets**    | ------       | **Code Assets**            | ------       | **Design Assets** | ------       | **Sound Assets**  | ------       |
 |-------------------|--------------|----------------------------|--------------|-------------------|--------------|-------------------|--------------|
 | ***File Type***   | ***Prefix*** | ***File Type***            | ***Prefix*** | ***File Type***   | ***Prefix*** | ***File Type***   | ***Prefix*** |
 | Texture           | T            | Blueprint                  | BP           | Data Asset        | DA           | Wave              | W            |
