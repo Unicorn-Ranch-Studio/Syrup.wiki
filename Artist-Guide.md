@@ -26,6 +26,7 @@ Here lies the art bible we artists wield to be contributing members of this game
 6. Scale reference: The default unreal character is 6ft tall
 7. Must be Z up
 8. Models should be manifold unless there is a special circumstance 
+9. Pivot must be at the bottom middle or corner of mesh
 
 ### Textures and Materials
 
