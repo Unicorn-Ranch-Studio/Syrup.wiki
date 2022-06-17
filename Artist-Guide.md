@@ -20,7 +20,7 @@ Here lies the art bible we artists wield to be contributing members of this game
 
 1. Imported as .obj if going into another program before unreal 
 2. Import as .fbx when going into unreal 
-3. Double-check for n-gons 
+3. No n-gons 
 4. Max of 4k polygons per mesh
 5. Model as exact in-game size, when imported should be the correct scale
 6. Scale reference: The default unreal character is 6ft tall
@@ -53,6 +53,7 @@ General
 * Diffuse: DF
 * Specular: SP
 * Glossiness: G
+* User Interface: UI_featurename_name
 
 
 
