@@ -63,41 +63,14 @@ Examples:
 
 ```
 |-- Content
-    |-- Core
-    |-- Developer Tools
-    |-- Galaxy Map
-    |-- Parts
-        |-- [Each Part]
-    |-- Ships
-    |-- Star Systems
-        |-- [Each System Type]
-    |-- UI
-        |-- [Each UI Element]
-    |-- Voidsongs
-        |-- Motifs
-            |-- Factions
-                |-- [Each Motif]
-            |-- Nouns
-                |-- [Each Motif]
-            |-- Verbs
-                |-- [Each Motif]
+    |-- Plants
+    |-- Trash
+    |-- NPCs
+    |-- Game Management
 |-- Source
-    |-- Voidsinger
-        |-- Core
-        |-- UI
-        |-- Voidgrids
-            |-- Ships
-            |-- Parts
-        |-- Voidsongs
-            |-- Motifs
-                |-- Factions
-                |-- Nouns
-                |-- Verbs
-        |-- Voidsongs
-            |-- Motifs
-                |-- Factions
-                |-- Nouns
-                |-- Verbs
-    |-- VoidsingerEditorTools
-        |-- Part Editor
+    |-- Syrup
+        |-- Plants
+        |-- Trash
+        |-- NPCs
+        |-- Game Management
 ```
