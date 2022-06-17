@@ -12,4 +12,4 @@
   * ### [Variables](https://github.com/LiamDHealey/Syrup/wiki/Variable-Coding-Standards)
   * ### [Commenting Guide](https://github.com/LiamDHealey/Syrup/wiki/Commenting-Guide)
 * ## Designer's Guide (Not Made Yet)
-* ## Artist's Guide (https://github.com/LiamDHealey/Syrup/wiki/Artist-Guide)
+* ## [Artist's Guide](https://github.com/LiamDHealey/Syrup/wiki/Artist-Guide)
