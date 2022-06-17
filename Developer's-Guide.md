@@ -51,10 +51,10 @@ Examples:
 |-------------------|--------------|----------------------------|--------------|-------------------|--------------|-------------------|--------------|
 | ***File Type***   | ***Prefix*** | ***File Type***            | ***Prefix*** | ***File Type***   | ***Prefix*** | ***File Type***   | ***Prefix*** |
 | Texture           | T            | Blueprint                  | BP           | Data Asset        | DA           | Wave              | W            |
-| Material          | M            | Widget Blueprint           | WBP          | Part Data Asset   | PDA          | Metasound         | MS           |
-| Material Instance | MI           | Blueprint Function Library | BFL          | Ship Data Asset   | SDA          | Sound Class       | SC           |
-| Niagara Emitter   | FXE          | Blueprint Macro Library    | BML          | Data Table        | DT           | Sound Class Mix   | SMX          |
-| Niagara System    | FXS          | Blueprint Interface        | BI           | Curve Table       | CT           | Sound Attenuation | SA           |
+| Material          | M            | Widget Blueprint           | WBP          | Data Table        | DT           | Metasound         | MS           |
+| Material Instance | MI           | Blueprint Function Library | BFL          | Curve Table       | CT           | Sound Class       | SC           |
+| Niagara Emitter   | FXE          | Blueprint Macro Library    | BML          |                   |              | Sound Class Mix   | SMX          |
+| Niagara System    | FXS          | Blueprint Interface        | BI           |                   |              | Sound Attenuation | SA           |
 | Niagara Function  | FXF          | Enum                       | E            |                   |              |                   |              |
 | Static Mesh       | SM           | Structure                  | F            |                   |              |                   |              |
 | Skeletal Mesh     | SKM          |                            |              |                   |              |                   |              |
