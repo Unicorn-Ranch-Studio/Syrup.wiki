@@ -5,8 +5,8 @@ NPCs are the player's primary ally and form of progression throughout the game. 
 | Name         | Associated Plant | Quest                                                                        | Note                                 |
 |--------------|------------------|------------------------------------------------------------------------------|--------------------------------------|
 | Riley        | Shrub            | The Tutorial*                                                                | Is a raccoon. Will take the trash the player has collected and recycle it to end the day. Will start free of trash.                                                                           |
-| Shrimp       | ?*               | ?*                                                                           | Is an armadillo.                     |
-| Fisherman    | ?*               | Collect 3 pieces of 1 star or better aquatic garbage*                        | Is a fish. Found near a body of  water.                                                                                                                                                  |
+| Shrimp       | Mushrooms        | ?*                                                                           | Is an armadillo.                     |
+| Fisherman    | Cat tails        | Collect 3 pieces of 1 star or better aquatic garbage*                        | Is a fish. Found near a body of  water.                                                                                                                                                  |
 
 ## Minigames
 
