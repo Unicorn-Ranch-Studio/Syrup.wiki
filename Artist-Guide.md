@@ -53,7 +53,7 @@ General
 * Diffuse: DF
 * Specular: SP
 * Glossiness: G
-* User Interface: UI_featurename_name
+* User Interface: HUD_featurename_name
 
 
 
