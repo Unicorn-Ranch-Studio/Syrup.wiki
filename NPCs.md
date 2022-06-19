@@ -11,7 +11,7 @@ NPCs are the player's primary ally and form of progression throughout the game. 
 | `Shrimp`     | `Mushrooms`      | `9` × Shiny Rocks*                                                                                                   | Is an armadillo.                                                                                                                                      |
 | `????`       | `Flower`         | `6` × Bird Photos* `6` × Aquatic Garbage*                                                                                   |                                                                                                                                                       |
 | `????`       | `Evergreen`      | `9` × Bird Photos* `6` × Aquatic Garbage* `3` × Shiny Rocks*                                                               |                                                                                                                                                       |
-| `????`       | `Big Tree`       | `9` × Bird Photos* `6` × Aquatic Garbage* `3` × Shiny Rocks*                                                               |                                                                                                                                                       |
+| `????`       | `Big Tree`       | `9` × Bird Photos* `12` × Aquatic Garbage* `12` × Shiny Rocks*                                                               |                                                                                                                                                       |
 | `????`       | `Berry Bush`     | `15` × Bird Photos* `15` × Aquatic Garbage* `15` × Shiny Rocks*                                                               |                                                                                                                                                       |
 
 ## Minigames
@@ -28,7 +28,7 @@ Birds will spawn around the map and the goal is to take photos of them from as c
 * **Cost:** 1 energy/throw
 * **Reward:** Shiny Rock (1-3 star quality the hardness of the rock)
 
-Small rocks will spawn around the map. The player can pick up these rocks and then throw them at hard things to break them open to find crystals. Throwing distance is determined by how long the player holds the button, but if held too long the power will decrease. The higher the power the fewer number of throws it will take to break the rock. Hitting hard objects with the rock also helps break it quicker.
+Small rocks will spawn around the map. The player can pick up these rocks and then throw them at hard things to break them open to find crystals. Throwing distance is determined by how long the player holds the button, but if held too long the power will decrease. The higher the power the fewer number of throws it will take to break the rock. Hitting hard objects with the rock also helps break them quicker.
 
 ### Trash Fishing
 
