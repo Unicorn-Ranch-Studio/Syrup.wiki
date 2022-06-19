@@ -16,9 +16,10 @@
 
 ## Branching
 - Create branches ***only*** when starting work on a new issue. Each issue should have an associated branch with the same name.
-- Branch names should always be lower kebab case. Ex: `create-part-modules`
 - Avoid merging with any branch other than master.
 - Don't merge your branch into master without first creating a [pull request](https://github.com/Hexrin/Voidsinger/wiki/Developer's-Guide#pull-requests).
+- Create your branch using the issue create branch button.
+<img width="265" alt="image" src="https://user-images.githubusercontent.com/56327428/174495651-07850c0a-186a-40e7-9913-2c4d64782504.png">
 
 ## Pull Requests
 Pull requests are how your project manager is able to tell that your work has been completed and allows them to review your work and ensure it is up to standards.
