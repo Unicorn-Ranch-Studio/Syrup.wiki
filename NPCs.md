@@ -1,6 +1,6 @@
 NPCs are the player's primary ally and form of progression throughout the game. Most NPCs will start traped by [trash](https://github.com/LiamDHealey/Syrup/wiki/Trash/) at the start of the game. Once freed the NPC will give the player a quest involving the completion of minigames at the cost of energy in order to unlock a new [plant](https://github.com/LiamDHealey/Syrup/wiki/Plants/) type.
 
-*Not final stat
+## NPC List
 
 | Name         | Associated Plant | Quest                                                                                                                | Note                                                                                                                                                  |
 |--------------|------------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -13,6 +13,8 @@ NPCs are the player's primary ally and form of progression throughout the game. 
 | `????`*      | `Evergreen`      | `9` × Bird Photos* `6` × Aquatic Garbage* `3` × Shiny Rocks*                                                               |                                                                                                                                                       |
 | `????`*      | `Big Tree`       | `9` × Bird Photos* `12` × Aquatic Garbage* `12` × Shiny Rocks*                                                               |                                                                                                                                                       |
 | `????`*      | `Berry Bush`     | `15` × Bird Photos* `15` × Aquatic Garbage* `15` × Shiny Rocks*                                                               |                                                                                                                                                       |
+
+*Not final stat
 
 ## Minigames
 
