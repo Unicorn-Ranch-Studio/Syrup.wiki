@@ -11,3 +11,5 @@ Trash is the primary enemy of the player and the source of conflict and challeng
 | `Rusting` `Machinery` | `3`* hp | `5`* m        | `5`* energy  | `3`* nights                                                                                   | `Ancient Factory` — At the end of every `1` night this will spawn `3` Litter somewhere within the damage radius of this ignoring protection radii.    |
 | `Toxic` `Chemicals`   | `1`* hp | `7`* m        | `2`* energy  | `2`* nights                                                                                   | `Seeping Toxins` — At the end of every `2` nights the damage of this will increase by `1`.                                                            |
 | `Radioactive` `Waste` | `3`* hp | `7`* m        | `5`* energy  | `3`* nights                                                                                   | `Forever Tainted` — The damaged area of this trash remains for `3` nights after this has been cleaned up.                                             |
+
+*Not final stat
