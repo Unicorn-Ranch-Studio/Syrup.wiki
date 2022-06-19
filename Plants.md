@@ -1,6 +1,6 @@
 Plants and the way that the player will progress. Plants can be planted in certain soil types at the cost of energy once the player has unlocked the necessary seeds from an [NPC](https://github.com/LiamDHealey/Syrup/wiki/NPCs) after which the plant will take time to grow. Plants will start with full health but while they are growing they have no protection radius and their effect will not take place. Plants have a protection radius that prevents [trash](https://github.com/LiamDHealey/Syrup/wiki/Trash/) from spreading near them and some have special effects that help the player defend against the [trash](https://github.com/LiamDHealey/Syrup/wiki/Trash/). Plants will take damage from nearby [trash](https://github.com/LiamDHealey/Syrup/wiki/Trash/) and will die if the [trash](https://github.com/LiamDHealey/Syrup/wiki/Trash/) is not cleaned, and if all plants are killed then the game is lost.
 
-*Not final stat
+## Plant List
 
 | Name               | Health   | Protection Radius | Planing Cost | Growth Time | Associated NPC                                                            | Effect                                                                                                                                                |
 |--------------------|----------|-------------------|--------------|-------------|-----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -12,3 +12,5 @@ Plants and the way that the player will progress. Plants can be planted in certa
 | `Evergreen`*       | `8`* hp  | `4`* m            | `4`* energy  | `4`* days  | `????`*                                                                         | `Smells Nice` — Reduces the damage radius of trash that `damages this` by `2`m for `1` night.                                                         |
 | `Big Tree`*        | `15`* hp | `6`* m            | `8`* energy  | `4`* days   | `????`*                                                                         | `Mycorrhizal Hub` — At the end of every `2` days this will heal all plants within the `protection radius` `1`hp.                                      |
 | `Berry` `Bush`*    | `1`* hp  | `1`* m            | `10`* energy | `5`* days   | `????`*                                                                         | `Tasty Berries` — At the end of every `3` days this will grow berries that can be eaten to gain `1` energy.                                           |
+
+*Not final stat
