@@ -2,6 +2,7 @@
 * ## [Plants](https://github.com/LiamDHealey/Syrup/wiki/Plants/)
 * ## [Trash](https://github.com/LiamDHealey/Syrup/wiki/Trash/)
 * ## [NPCs](https://github.com/LiamDHealey/Syrup/wiki/NPCs)
+* ## [Player Character](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Player-Character)
 
 ***
 
