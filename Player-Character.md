@@ -4,5 +4,5 @@ The player character, Syrup, is a woodpecker who set out to clear the land of tr
 
 ## Controls
 
-The controls will be a left-click to move and right-click to interact. The player will automatically walk towards anything out of range before interacting. The player can also be moved by using WASD. To plant plants the player interacts with the ground and then selects what they want to plant from a menu.
+The controls will be a left-click to move and right-click to interact. Syrup will walk automatically to wherever the player clicks, and if the mouse is held then Syrup will follow the mouse. When interacting Syrup will automatically walk towards anything out of range. Any movement can be canceled by another click or by the player using WASD to move. To plant plants the player interacts with the ground and then selects what they want to plant from a menu.
 
