@@ -23,7 +23,7 @@ Here lies the art bible we artists wield to be contributing members of this game
 3. No n-gons 
 4. Max of 4k polygons per mesh
 5. Model as exact in-game size, when imported should be the correct scale
-6. Scale reference: The default unreal character is 6ft tall
+6. Scale reference: The default unreal character is ∼6ft tall
 7. Must be Z up
 8. Models should be manifold unless there is a special circumstance 
 9. Pivot must be at the bottom middle or corner of mesh
@@ -36,7 +36,7 @@ Here lies the art bible we artists wield to be contributing members of this game
 ### Importing into UE4
 
 User Interface 
-* Disable mitmaps 
+* Disable mipmaps 
 * UI compression settings
 
 General 
@@ -45,7 +45,7 @@ General
 
 ### Naming conventions
 
-* See developer's guide
+* See [developer's guide](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Developer's-Guide#naming-conventions)
 * For textures: Normal -> N_featurename_texturename 
 * Basecolor: BC 
 * Metallic: MT
