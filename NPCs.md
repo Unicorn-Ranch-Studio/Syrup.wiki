@@ -1,4 +1,4 @@
-NPCs are the player's primary ally and form of progression throughout the game. Most NPCs will start traped by [trash](https://github.com/LiamDHealey/Syrup/wiki/Trash/) at the start of the game. Once freed the NPC will give the player a quest involving the completion of minigames at the cost of energy in order to unlock a new [plant](https://github.com/LiamDHealey/Syrup/wiki/Plants/) type.
+NPCs are the player's primary ally and form of progression throughout the game. Most NPCs will start trapped by [trash](https://github.com/LiamDHealey/Syrup/wiki/Trash/) at the start of the game. NPCs are considered trapped whenever they are not within the protection radius of a [plant](https://github.com/LiamDHealey/Syrup/wiki/Plants/). Once freed the NPC will give the player a quest involving the completion of minigames at the cost of energy in order to unlock a new [plant](https://github.com/LiamDHealey/Syrup/wiki/Plants/) type. If an NPC is trapped after being freed, any quest progress will be lost and their associated plant will become locked again.
 
 ## NPC List
 
@@ -24,7 +24,7 @@ Minigames are things that the player can do in order to obtain items to fulfill 
 * **Reward** — Bird Photo
 * **Star Determiner** — Proximity to bird
 
-Birds will spawn around the map and the goal is to take photos of them from as close as possible without scaring the bird. In order to avoid scaring the bird, the player must walk slowly and avoid stepping on sticks. The bird may also fly away without being spooked and the camera will always scare away the bird.
+Birds can spawn anywhere within the forest and the goal is to take photos of them from as close as possible without scaring the bird. In order to avoid scaring the bird, the player must walk slowly and avoid stepping on sticks. The bird may also fly away without being spooked and the camera will always scare away the bird. To take a photo the player will right click on the bird.
 
 ### Rock Collecting
 
@@ -32,7 +32,7 @@ Birds will spawn around the map and the goal is to take photos of them from as c
 * **Reward** — Shiny Rock
 * **Star Determiner** — Hardness of rock
 
-Small rocks will spawn around the map. The player can pick up these rocks and then throw them at hard things to break them open to find crystals. Throwing distance is determined by how long the player holds the button, but if held too long the power will decrease. The higher the power the fewer number of throws it will take to break the rock. Hitting hard objects with the rock also helps break them quicker.
+Small rocks will spawn around the map near impassable terrain. The player can pick up these rocks and then throw them at hard things to break them open to find crystals. Throwing distance is determined by how long the player holds the button, but if held too long the power will decrease. The higher the power the fewer number of throws it will take to break the rock. Hitting hard objects with the rock also helps break them quicker. The player picks up rocks using right click and holds right click on the target to charge up a throw.
 
 ### Trash Fishing
 
@@ -40,4 +40,4 @@ Small rocks will spawn around the map. The player can pick up these rocks and th
 * **Reward** — Aquatic Trash (1-3 star quality the size of the trash)
 * **Star Determiner** — Size of trash
 
-Trash of varying sizes will spawn in bodies of water. The player's goal will be to cast their rod such that it lands on the trash and then reel it in without the trash getting caught on rocks. The player casts a line by holding a button and the duration of the hold determines how far the line will go. They will then hold that button to pull the trash towards themselves. The player may walk while fishing. If the trash hits a rock then the line is disconnected. Each cast cost 1 energy.
+Trash of varying sizes will spawn in bodies of water. The player's goal will be to cast their rod such that it lands on the trash and then reel it in without the trash getting caught on rocks. The player casts a line by holding a right click on the trash and the duration of the hold determines how far the line will go. They will then hold right click anywhere to pull the trash towards themselves. The player may walk while fishing. If the trash hits a rock then the line is disconnected. Each cast cost 1 energy.
