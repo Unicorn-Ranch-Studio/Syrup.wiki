@@ -14,3 +14,7 @@ These are areas where aquatic trash may spawn and no plants can be planted. The 
 These are areas where the player cannot walk, plants can not be planted, and trash can not spawn. These areas may be anything from canyons, to mountains, to collapsed skyscrapers.
 
 ## Fog of War
+There will be a fog of war preventing the player from seeing anything or walking outside of a 30m radius of a fully grown [plant](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Plants). Any [trash](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Trash) outside of the fog of war will not spread or activate its effect unless it has recently been outside of the fog of war. 
+
+## The player's Map
+The player will have a map that they may open at any time. This map will show the general layout of the terrain, the locations of themself, NPCs, any plants that will take damage during the night and the fog of war. NPC locations will not be m
