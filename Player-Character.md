@@ -1,4 +1,4 @@
-The player character, Syrup, is a woodpecker who set out to clear the land of trash and replant the forest. The Syrup will be controlled from a distant isometric view primarily using the mouse. Syrup can walk, clean garbage, plant plants, take bird photos, break open geodes, fish for trash, and talk to NPCs. Syrup has `25`* energy that is refilled at the start of every day which can be used to complete tasks.
+The player character, Syrup, is a tiny woodpecker who set out to clear the land of trash and replant the forest. Syrup will be much smaller than most other things in the environment. Syrup will be controlled from a distant isometric view primarily using the mouse. Syrup can walk, clean garbage, plant plants, take bird photos, break open geodes, fish for trash, and talk to NPCs. Syrup has `25`* energy that is refilled at the start of every day which can be used to complete tasks.
 
 ![image](https://user-images.githubusercontent.com/56327428/174516129-67503d3f-4656-4aea-ba8b-8f3a48b37e40.png)
 
