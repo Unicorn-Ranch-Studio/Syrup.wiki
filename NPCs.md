@@ -40,4 +40,7 @@ Small rocks will spawn around the map near impassable terrain. The player can pi
 * **Reward** — Aquatic Trash (1-3 star quality the size of the trash)
 * **Star Determiner** — Size of trash
 
-Trash of varying sizes will spawn in bodies of water. The player's goal will be to cast their rod such that it lands on the trash and then reel it in without the trash getting caught on rocks. The player casts a line by holding a right click on the trash and the duration of the hold determines how far the line will go. They will then hold right click anywhere to pull the trash towards themselves. The player may walk while fishing. If the trash hits a rock then the line is disconnected. Each cast cost 1 energy.
+Trash of varying sizes will spawn in bodies of water. The player's goal will be to cast their rod such that it lands on the trash and then reel it in without the trash getting caught on rocks. The player casts a line by holding a right click on the trash and the duration of the hold determines how far the line will go. They will then hold right click anywhere to pull the trash towards themselves. The player may walk but not swim while fishing. If the trash hits a rock then the line is disconnected. Each cast cost 1 energy.
+
+## Quests 
+Quests are started after the player has had their first conversation with an NPC after which the quest will appear in the player's quest menu. The player may then give the NPC any items that fulfil their quest. If an NPC is given a 2 or 3 star item that is more than is required to fulfill their quest the whole item will still be taken.
