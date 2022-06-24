@@ -17,13 +17,17 @@ These are the areas where different kinds of trash will be at the start of the g
 
 > [Insert Map with Terrain and Rotting Pile Zone Here]
 
+> [Insert Map with Terrain and Pesticide Zone Here]
+
 > [Insert Map with Terrain and Sewage Zone Here]
 
 > [Insert Map with Terrain and Rusting Machinery Zone Here]
 
-> [Insert Map with Terrain and Toxic Chemicals Here]
+> [Insert Map with Terrain and Biohazard Zone Here]
 
-> [Insert Map with Terrain and Radioactive Waste Here]
+> [Insert Map with Terrain and Radioactive Waste Zone Here]
+
+> [Insert Map with Terrain and Toxic Chemicals Zone Here]
 
 ### Water
 These are areas where aquatic trash may spawn and no plants can be planted. The [player](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Player-Character) can swim across these areas although at a slower pace than walking, and, in rivers, currents may push the player.
