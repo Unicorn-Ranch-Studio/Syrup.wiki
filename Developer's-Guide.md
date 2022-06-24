@@ -21,13 +21,6 @@
 - Create your branch using the issue create branch button.
 <img width="265" alt="image" src="https://user-images.githubusercontent.com/56327428/174495651-07850c0a-186a-40e7-9913-2c4d64782504.png">
 
-## Pull Requests
-Pull requests are how your project manager is able to tell that your work has been completed and allows them to review your work and ensure it is up to standards.
-**Rules**
-- Always create a pull request when you want to merge your changes into master.
-- Never approve and merge your own pull request.
-- When you create a pull request, add it as a linked pull request to the issue you were working on.
-
 ***
 
 # File System
@@ -41,16 +34,16 @@ All assets should follow one of the following naming conventions:
 
 Examples:
 
-* `T_Cannon_Barrel`
-* `T_Background_Star_1`
-* `PDA_Cannon`
-* `BP_EnemySpawner`
-* `BB_Hawk`
-* `BP_Task_LookAtPlayer`
+* `T_Tree_Leaf`
+* `DA_Tree_Stats`
+* `SM_Rock_Small_12`
+* `SM_Rock_Small_3`
+* `BP_PlayerCharacter`
 
-| **Art Assets**    | ------       | **Code Assets**            | ------       | **Design Assets** | ------       | **Sound Assets**  | ------       |
-|-------------------|--------------|----------------------------|--------------|-------------------|--------------|-------------------|--------------|
+### Prefixes
+
 | ***File Type***   | ***Prefix*** | ***File Type***            | ***Prefix*** | ***File Type***   | ***Prefix*** | ***File Type***   | ***Prefix*** |
+|-------------------|--------------|----------------------------|--------------|-------------------|--------------|-------------------|--------------|
 | Texture           | T            | Blueprint                  | BP           | Data Asset        | DA           | Wave              | W            |
 | Material          | M            | Widget Blueprint           | WBP          | Data Table        | DT           | Metasound         | MS           |
 | Material Instance | MI           | Blueprint Function Library | BFL          | Curve Table       | CT           | Sound Class       | SC           |
@@ -59,6 +52,18 @@ Examples:
 | Niagara Function  | FXF          | Enum                       | E            |                   |              |                   |              |
 | Static Mesh       | SM           | Structure                  | F            |                   |              |                   |              |
 | Skeletal Mesh     | SKM          |                            |              |                   |              |                   |              |
+
+### Feature Name
+
+This should be the main feature that the asset is related to but not necessarily what the asset is, and can be shared with assets with different functions.
+
+### Asset Name
+
+This should be what the asset actually is as specifically as possible, and can be shared ***only*** with assets with the same purpose. Only necessary if the feature requires multiple assets.
+
+### Asset Number
+
+This should be unique to the asset. Only necessary if there are other assets with the same purpose.
 
 ## Hierarchy
 
