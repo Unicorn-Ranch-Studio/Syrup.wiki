@@ -3,7 +3,7 @@
 ## Terrain Features
 
 ### Safe Zone
-This is the players starting area. I will start with no trash inside and be completely covered by protection areas created by [shrubs](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Plants/). Riley, the starting [NPC](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/NPCs/) will also be in this area. This area is not immune to trash spreading and the game will be lost if this area is completely contaminated.
+This is the players starting area. This area will start with no trash inside and be completely covered by protection areas created by [shrubs](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Plants/). Riley, the starting [NPC](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/NPCs/) will also be in this area. This area is not immune to trash spreading and the game will be lost if this area is completely contaminated.
 
 > [Insert Map with Terrain and Safe Zone Here]
 
