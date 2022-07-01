@@ -9,7 +9,7 @@ This is the players starting area. This area will start with no trash inside and
 
 ### Trash Zones
 
-These are the areas where different kinds of trash will be at the start of the game. Trash will no be limited to these zones and my spread out of them over the course of the game.
+These are the areas where different kinds of trash will be at the start of the game. Trash will not be limited to these zones and may spread out of them over the course of the game.
 
 > [Insert Map with Terrain and Liter Zone Here]
 
