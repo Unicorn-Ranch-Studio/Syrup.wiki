@@ -7,6 +7,21 @@ This is the players starting area. This area will start with no trash inside and
 
 ![SyrupMap_SafeZone](https://user-images.githubusercontent.com/56327428/176984530-ab7cc4c7-37d4-4346-b683-67d4074674f5.png)
 
+### NPC Locations
+These are all of the locations where NPCs can be found.
+
+![SyrupMap_NPCLocations](https://user-images.githubusercontent.com/56327428/176984741-bc57bf6d-1112-4788-afc8-163f41bc9775.png)
+
+### Water
+These are areas where aquatic trash may spawn and no plants can be planted. The [player](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Player-Character) can swim across these areas although at a slower pace than walking, and, in rivers, currents may push the player.
+
+> [Insert Map with only Water here]
+
+### Impassable Terrain
+These are areas where the player cannot walk, plants can not be planted, and trash can not spawn. These areas may be anything from canyons, to mountains, to collapsed skyscrapers.
+
+![SyrupMap_ImpassableTerrain](https://user-images.githubusercontent.com/56327428/176984745-aed83db7-b0be-4949-bccb-e17aceeb125c.png)
+
 ### Trash Zones
 
 These are the areas where different kinds of trash will be at the start of the game. Trash will not be limited to these zones and may spread out of them over the course of the game.
@@ -37,16 +52,6 @@ These are the areas where different kinds of trash will be at the start of the g
 
 #### Toxic Chemicals
 ![SyrupMap_ToxicChemicalsZone](https://user-images.githubusercontent.com/56327428/176984649-886c8902-cc25-40d3-ae7c-7394fb989f2a.png)
-
-### Water
-These are areas where aquatic trash may spawn and no plants can be planted. The [player](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Player-Character) can swim across these areas although at a slower pace than walking, and, in rivers, currents may push the player.
-
-> [Insert Map with only Water here]
-
-### Impassable Terrain
-These are areas where the player cannot walk, plants can not be planted, and trash can not spawn. These areas may be anything from canyons, to mountains, to collapsed skyscrapers.
-
-> [Insert Map with only impassable terrain Here]
 
 ## Fog of War
 There will be a fog of war preventing the player from seeing anything or walking outside of a `30`*m radius of a fully grown [plant](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Plants). Any [trash](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Trash) outside of the fog of war will not spread or activate its effect unless it has recently been outside of the fog of war. 
