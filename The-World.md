@@ -2,13 +2,6 @@
 
 ## Terrain Features
 
-| | |
-|-|-|
-| [Safe Zone](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#safe-zone)      | [NPC Locations](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#npc-locations) |
-| ![SyrupMap_SafeZone](https://user-images.githubusercontent.com/56327428/176984530-ab7cc4c7-37d4-4346-b683-67d4074674f5.png)                            | ![SyrupMap_NPCLocations](https://user-images.githubusercontent.com/56327428/176984741-bc57bf6d-1112-4788-afc8-163f41bc9775.png) |
-| [Water](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#water) | [Impassable Terrain](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#impassable-terrain) |
-| ![SyrupMap_Water](https://user-images.githubusercontent.com/56327428/177021825-5811676b-d713-4e86-b3d2-80d1ecdafeed.png)                               | ![SyrupMap_ImpassableTerrain](https://user-images.githubusercontent.com/56327428/176984745-aed83db7-b0be-4949-bccb-e17aceeb125c.png) |
-
 ### Safe Zone
 This is the player's starting area. This area will start with no trash inside and be completely covered by protection areas created by [shrubs](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Plants/). Riley, the starting [NPC](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/NPCs/) will also be in this area. This area is not immune to trash spreading and the game will be lost if this area is completely contaminated. 
 
@@ -20,6 +13,13 @@ These are areas where aquatic trash may spawn and no plants can be planted. The 
 
 ### Impassable Terrain
 These are areas where the player cannot walk, plants can not be planted, and trash can not spawn. These areas may be anything from canyons to mountains, to collapsed skyscrapers.
+
+| | |
+|-|-|
+| [Safe Zone](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#safe-zone)      | [NPC Locations](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#npc-locations) |
+| ![SyrupMap_SafeZone](https://user-images.githubusercontent.com/56327428/176984530-ab7cc4c7-37d4-4346-b683-67d4074674f5.png)                            | ![SyrupMap_NPCLocations](https://user-images.githubusercontent.com/56327428/176984741-bc57bf6d-1112-4788-afc8-163f41bc9775.png) |
+| [Water](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#water) | [Impassable Terrain](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#impassable-terrain) |
+| ![SyrupMap_Water](https://user-images.githubusercontent.com/56327428/177021825-5811676b-d713-4e86-b3d2-80d1ecdafeed.png)                               | ![SyrupMap_ImpassableTerrain](https://user-images.githubusercontent.com/56327428/176984745-aed83db7-b0be-4949-bccb-e17aceeb125c.png) |
 
 ### Trash Zones
 These are the areas where different kinds of trash will be at the start of the game. Trash will not be limited to these zones and may spread out of them over the course of the game.
