@@ -4,7 +4,7 @@
 
 | | |
 |-|-|
-| [Safe Zone](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#safe-zone) | [NPC Locations](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#npc-locations) |
+| [Safe Zone](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#safe-zone)      | [NPC Locations](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#npc-locations) |
 | ![SyrupMap_SafeZone](https://user-images.githubusercontent.com/56327428/176984530-ab7cc4c7-37d4-4346-b683-67d4074674f5.png)                            | ![SyrupMap_NPCLocations](https://user-images.githubusercontent.com/56327428/176984741-bc57bf6d-1112-4788-afc8-163f41bc9775.png) |
 | [Water](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#water) | [Impassable Terrain](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World#impassable-terrain) |
 | ![SyrupMap_Water](https://user-images.githubusercontent.com/56327428/177021825-5811676b-d713-4e86-b3d2-80d1ecdafeed.png)                               | ![SyrupMap_ImpassableTerrain](https://user-images.githubusercontent.com/56327428/176984745-aed83db7-b0be-4949-bccb-e17aceeb125c.png) |
