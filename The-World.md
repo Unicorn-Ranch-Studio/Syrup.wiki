@@ -6,7 +6,7 @@
 This is the player's starting area. This area will start with no trash inside and be completely covered by protection areas created by [shrubs](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Plants/). Riley, the starting [NPC](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/NPCs/) will also be in this area. This area is not immune to trash spreading and the game will be lost if this area is completely contaminated. 
 
 ### NPC Locations
-These are all of the locations where NPCs can be found NPCs will not wander from these locations.
+These are all of the locations where [NPCs](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/NPCs/) can be found [NPCs](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/NPCs/) will not wander from these locations.
 
 ### Water
 These are areas where aquatic trash may spawn and no plants can be planted. The [player](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Player-Character) can swim across these areas although at a slower pace than walking, and, in rivers, currents may push the player.
