@@ -51,6 +51,7 @@ Examples:
 | Niagara System    | FXS          | Blueprint Interface        | BI           |                   |              | Sound Attenuation | SA           |
 | Niagara Function  | FXF          | Enum                       | E            |                   |              |                   |              |
 | Static Mesh       | SM           | Structure                  | F            |                   |              |                   |              |
+| Paper Sprite      | S            |                            |              |                   |              |                   |              |
 | Skeletal Mesh     | SKM          |                            |              |                   |              |                   |              |
 
 ### Feature Name
