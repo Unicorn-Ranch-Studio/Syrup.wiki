@@ -4,7 +4,7 @@
 * ## [NPCs](https://github.com/LiamDHealey/Planting-Syrup/wiki/NPCs)
 * ## [Player Character](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Player-Character)
 * ## [The World](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/The-World)
-* ## [The World](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Design-Goals)
+* ## [Design Goals](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Design-Goals)
 
 ***
 
