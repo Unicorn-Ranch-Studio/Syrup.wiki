@@ -68,8 +68,8 @@ Plants should convey comfort and naturalness through:
 * Light + Bright colorizations, featuring warmer, fall colors (yellow-brown leaves, green-brown grasses)
 * Round shaping
 
-Expect some, yet little shine on the models
-Texture the models flat for now, after post-processing retexturing will occur
+Expect some, yet little shine on the models.
+Texture the models flat for now, after post-processing, retexturing will occur
 
 
 
