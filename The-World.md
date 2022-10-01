@@ -33,8 +33,5 @@ These are the areas where different kinds of trash will be at the start of the g
 | Biohazard | Radioactive Waste | Toxic Chemicals |
 | ![SyrupMap_BiohazardZone](https://user-images.githubusercontent.com/56327428/176984634-16c4ca90-f0cc-4688-816a-460a845ce3a5.png)                       | ![SyrupMap_RadioactiveWasteZone](https://user-images.githubusercontent.com/56327428/176984643-419d9ce6-5119-45bf-b8b8-258e6950c22b.png)                | ![SyrupMap_ToxicChemicalsZone](https://user-images.githubusercontent.com/56327428/176984649-886c8902-cc25-40d3-ae7c-7394fb989f2a.png) |
 
-## Fog of War
-There will be a fog of war preventing the player from seeing anything or walking outside of a `30`*m radius of a fully grown [plant](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Plants). Any [trash](https://github.com/Unicorn-Ranch-Studio/Planting-Syrup/wiki/Trash) outside of the fog of war will not spread or activate its effect unless it has recently been outside of the fog of war. 
-
 ## The Player's Map
 The player will have a map that they may open at any time. This map will show the general layout of the terrain, the locations of themselves, NPCs, any plants that will take damage during the night and the fog of war. The map will fill itself out as the fog of war is cleared, but information will not be removed from the map when the fog of war expands.
