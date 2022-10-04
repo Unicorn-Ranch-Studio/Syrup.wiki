@@ -20,4 +20,4 @@ While the player is holding right click there will be a very small icon indicati
 #### Planting
 To plant plants the player holds right click on the ground and drags in the direction they want the plant to face. While they are holding the right click they can use the scroll wheel to select which plant to plant from a circular menu that appears around the cursor. During this time a transparent version of the thing being planted will appear. The icons in the plant selecting menu will list the planting cost of the plant and the icon and the preview model will be greyed out if Syrup does not have enough energy to plant that type of plant. 
 
-Syrup must first walk to the area before the planting process begins and once it does it takes a short amount of time and at any point before compleation the player can cancel the action with no consequences.
+Syrup must first walk to the area before the planting process begins and once it does it takes a short amount of time and at any point before completion the player can cancel the action with no consequences.
