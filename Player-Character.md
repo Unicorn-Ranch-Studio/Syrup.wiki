@@ -24,3 +24,6 @@ Syrup must first walk to the area before the planting process begins and once it
 
 #### Picking up Trash
 To pick up trash the player just holds right click on that trash and the releases. Syrup must first walk to the trash before the picking up process begins and once it does it takes a short amount of time and at any point before completion the player can cancel the action with no consequences.
+
+#### Sleeping
+At any point the player may sleep to end their turn. They can do this by selecting the sleep option from the plant selection menu.
