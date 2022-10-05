@@ -21,6 +21,7 @@ While the player is holding right click there will be a very small icon indicati
 To plant plants the player holds right click on the ground and drags in the direction they want the plant to face. While they are holding the right click they can use the scroll wheel to select which plant to plant from a circular menu that appears around the cursor. During this time a transparent version of the thing being planted will appear. The icons in the plant selecting menu will list the planting cost of the plant and the icon and the preview model will be greyed out if Syrup does not have enough energy to plant that type of plant. 
 
 Syrup must first walk to the area before the planting process begins and once it does it takes a short amount of time and at any point before completion the player can cancel the action with no consequences.
+![image](https://user-images.githubusercontent.com/56327428/193968411-45f221e4-5c04-46ef-a573-7f601c99fbe5.png)
 
 #### Picking up Trash
 To pick up trash the player just holds right click on that trash and the releases. Syrup must first walk to the trash before the picking up process begins and once it does it takes a short amount of time and at any point before completion the player can cancel the action with no consequences.
