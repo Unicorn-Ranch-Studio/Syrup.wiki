@@ -9,8 +9,8 @@ The controls will be left-click or WASD to move, right-click to select, and hold
 ### Movement
 Syrup will walk automatically, pathing around any obstacles, to wherever the player left-clicks or interacts with, and if the left-click is held then Syrup will follow the mouse. When interacting Syrup will automatically walk towards anything out of range. Any movement can be interrupted by another click or by the player using WASD to move. 
 
-### Selecting
-The player can select a single plant or piece trash, and doing so will show all the stats of and the things being effected by and affecting the thing selected. For example if the player selects a bramble, it should show the health of the bramble, how much damage it will take during the next night, outline its range, draw arrows from trash that is damaging it, how much damage that trash will deal, and arrows to trash that it is reducing the range of.
+### Stat Viewing
+The player can view the stats of trash or plants but hovering over them, and doing so will show all the stats of and the things being effected by and affecting the thing selected. For example if the player selects a bramble, it should show the health of the bramble, how much damage it will take during the next night, outline its range, draw arrows from trash that is damaging it, how much damage that trash will deal, and arrows to trash that it is reducing the range of. 
 
 To deselect an object the player may right click on anything not interactable like the ground.
 
