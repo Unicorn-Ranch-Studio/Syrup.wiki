@@ -1,5 +1,20 @@
 Here lies the art bible we artists wield to be contributing members of this game...
 
+### Art Direction
+Prioritize saturation of color over definition of texture
+
+Trash should convey dismay and unnaturalness through:
+* Dark colorizations, featuring cool colors, especially violet
+* Jagged shaping, to contrast the “natural” shapings
+* Some trash should feature slightly emissive materials for added effect
+
+Plants should convey comfort and naturalness through:
+* Light + Bright colorizations, featuring warmer, fall colors (yellow-brown leaves, green-brown grasses)
+* Round shaping
+
+Expect some, yet little shine on the models.
+Texture the models flat for now, after post-processing, retexturing will occur
+
 ### Concept Art
 
 1. Front and side view of prop/character/foliage
@@ -55,21 +70,6 @@ General
 * Specular: SP
 * Glossiness: G
 * User Interface: HUD_featurename_name
-
-### Art Direction
-Prioritize saturation of color over definition of texture
-
-Trash should convey dismay and unnaturalness through:
-* Dark colorizations, featuring cool colors, especially violet
-* Jagged shaping, to contrast the “natural” shapings
-* Some trash should feature slightly emissive materials for added effect
-
-Plants should convey comfort and naturalness through:
-* Light + Bright colorizations, featuring warmer, fall colors (yellow-brown leaves, green-brown grasses)
-* Round shaping
-
-Expect some, yet little shine on the models.
-Texture the models flat for now, after post-processing, retexturing will occur
 
 
 
